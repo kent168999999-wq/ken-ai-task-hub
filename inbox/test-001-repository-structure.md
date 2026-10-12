@@ -1,6 +1,6 @@
 ---
 title: "检查任务箱仓库结构"
-status: pending
+status: done
 priority: normal
 created_at: 2026-10-11
 requested_by: "Ken"
